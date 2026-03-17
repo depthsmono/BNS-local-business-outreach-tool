@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+enriched_businesses.csv
+contacts.csv
+export*.csv
+.DS_Store
